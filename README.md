@@ -1,0 +1,1 @@
+# This is the basic code of python for beginners. I'll update it overtime 
